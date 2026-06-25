@@ -1,0 +1,6 @@
+loan_type,pd_estimate,lgd_assumption,total_ead,expected_loss
+Mortgage,0.2514,0.45,210750027,23845996
+Business,0.1022,0.45,16268324,748543
+Auto,0.0592,0.45,12224754,325597
+Personal,0.0574,0.45,12333591,318528
+Credit Card,0.0548,0.45,3073441,75765
